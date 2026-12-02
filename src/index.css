@@ -31,30 +31,30 @@
   }
 
   :root[data-theme="LIGHT"] {
-    --bg-app: #e2e8f0;
-    --bg-panel: #f8fafc;
-    --bg-panel-header: #f1f5f9;
-    --border-panel: #cbd5e1;
-    --border-inner: #94a3b8;
-    --text-main: #0f172a;
-    --text-sub: #334155;
-    --text-dim: #64748b;
-    --accent: #0f172a;
-    --accent-glow: rgba(15, 23, 42, 0.2);
+    --bg-app: #eaeaea;
+    --bg-panel: #ffffff;
+    --bg-panel-header: #f3f3f3;
+    --border-panel: #d4d4d4;
+    --border-inner: #a3a3a3;
+    --text-main: #1f1f1f;
+    --text-sub: #4a4a4a;
+    --text-dim: #6e6e6e;
+    --accent: #4a4a4a;
+    --accent-glow: rgba(74, 74, 74, 0.2);
 
-    --btn-bg: #f8fafc;
-    --btn-border: #e2e8f0;
-    --btn-border-b: #cbd5e1;
-    --btn-border-r: #94a3b8;
-    --btn-text: #475569;
-    --btn-hover-bg: #e2e8f0;
-    --btn-hover-text: #0f172a;
+    --btn-bg: #f7f7f7;
+    --btn-border: #d4d4d4;
+    --btn-border-b: #b3b3b3;
+    --btn-border-r: #c2c2c2;
+    --btn-text: #4a4a4a;
+    --btn-hover-bg: #e5e5e5;
+    --btn-hover-text: #171717;
     --btn-hover-border-t: #ffffff;
 
-    --btn-active-bg: #0f172a;
-    --btn-active-border: #475569;
-    --btn-active-border-b: #000000;
-    --btn-active-border-r: #020617;
+    --btn-active-bg: #4a4a4a;
+    --btn-active-border: #666666;
+    --btn-active-border-b: #262626;
+    --btn-active-border-r: #333333;
     --btn-active-text: #ffffff;
   }
 

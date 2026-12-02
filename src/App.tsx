@@ -46,7 +46,7 @@ export interface ThemeOption {
 }
 
 export const THEME_OPTIONS: ThemeOption[] = [
-  { id: 'LIGHT', label: 'LIGHT', dotColor: '#64748b' },
+  { id: 'LIGHT', label: 'LIGHT', dotColor: '#737373' },
   { id: 'PEPER', label: 'PEPER', dotColor: '#D95430' },
   { id: 'NAVY', label: 'NAVY', dotColor: '#3b82f6' },
   { id: 'BLACK', label: 'BLACK', dotColor: '#000000' },
@@ -55,7 +55,7 @@ export const THEME_OPTIONS: ThemeOption[] = [
 
 export const THEME_HEADER_COLORS: Record<Theme, string> = {
   PEPER: '#EBE4D5',
-  LIGHT: '#f1f5f9',
+  LIGHT: '#f3f3f3',
   NAVY: '#0c121a',
   BLACK: '#121214',
   RED: '#170808',
@@ -1714,7 +1714,7 @@ export default function App() {
               normalizedTheme === 'PEPER' 
                 ? "text-[#241D17] drop-shadow-none" 
                 : normalizedTheme === 'LIGHT' 
-                ? "text-[#0f172a] drop-shadow-none"
+                ? "text-[#1f1f1f] drop-shadow-none"
                 : "text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]"
             )}>
               SOLID GRAPHIC ART DESIGNER
@@ -1819,8 +1819,8 @@ export default function App() {
                    "px-2.5 text-[10px] uppercase font-bold font-mono transition-colors border-r cursor-pointer",
                    normalizedTheme === 'PEPER' ? "border-[#D2C9B8]" : "border-panel-border",
                    language === 'EN' 
-                     ? (normalizedTheme === 'PEPER' ? "bg-[#D95430] text-white" : "bg-accent/30 text-accent") 
-                     : (normalizedTheme === 'PEPER' ? "bg-white text-[#73634F] hover:bg-[#F2EFE6]" : "bg-panel-bg text-text-muted hover:bg-panel-border")
+                     ? (normalizedTheme === 'PEPER' ? "bg-[#D95430] text-white" : normalizedTheme === 'LIGHT' ? "bg-[#4a4a4a] text-white" : "bg-accent/30 text-accent") 
+                     : (normalizedTheme === 'PEPER' ? "bg-white text-[#73634F] hover:bg-[#F2EFE6]" : normalizedTheme === 'LIGHT' ? "bg-white text-[#4a4a4a] hover:bg-[#eaeaea]" : "bg-panel-bg text-text-muted hover:bg-panel-border")
                  )}
               >EN</button>
               <button 
@@ -1828,8 +1828,8 @@ export default function App() {
                  className={cn(
                    "px-2.5 text-[10px] uppercase font-bold font-mono transition-colors cursor-pointer", 
                    language === 'JP' 
-                     ? (normalizedTheme === 'PEPER' ? "bg-[#D95430] text-white" : "bg-[#c8cfdf] text-[#1a1b26]") 
-                     : (normalizedTheme === 'PEPER' ? "bg-white text-[#73634F] hover:bg-[#F2EFE6]" : "bg-panel-bg text-text-muted hover:bg-panel-border")
+                     ? (normalizedTheme === 'PEPER' ? "bg-[#D95430] text-white" : normalizedTheme === 'LIGHT' ? "bg-[#4a4a4a] text-white" : "bg-[#c8cfdf] text-[#1a1b26]") 
+                     : (normalizedTheme === 'PEPER' ? "bg-white text-[#73634F] hover:bg-[#F2EFE6]" : normalizedTheme === 'LIGHT' ? "bg-white text-[#4a4a4a] hover:bg-[#eaeaea]" : "bg-panel-bg text-text-muted hover:bg-panel-border")
                  )}
               >JP</button>
             </div>
